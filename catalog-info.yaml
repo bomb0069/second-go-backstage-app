@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: second-go-app
+  description: second test nodejs application with gitops
+  annotations:
+    github.com/project-slug: bomb0069/second-go-backstage-app
+    backstage.io/kubernetes-id: second-go-app
+spec:
+  type: service
+  owner: user:guest
+  lifecycle: experimental
